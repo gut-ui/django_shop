@@ -1,0 +1,23 @@
+/* static/css/style.css */
+body {
+    background-color: #f8f9fa;
+}
+
+.navbar {
+    margin-bottom: 30px;
+}
+
+.card {
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.badge.pending { background-color: #ffc107; }
+.badge.processing { background-color: #0dcaf0; }
+.badge.shipped { background-color: #198754; }
+.badge.delivered { background-color: #198754; }
+.badge.cancelled { background-color: #dc3545; }

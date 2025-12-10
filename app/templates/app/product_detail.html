@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ product.name }} - E-Shop{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-8">
+        <h1>{{ product.name }}</h1>
+        <p><strong>Price:</strong> ${{ product.price }}</p>
+        <p><strong>Category:</strong> {{ product.category.name }}</p>
+        <p><strong>Vendor:</strong> {{ product.vendor }}</p>
+        <p><strong>Material:</strong> {{ product.material }}</p>
+        <p><strong>Availability:</strong> 
+            {% if product.availability %}
+            <span class="text-success">In Stock</span>
+            {% else %}
+            <span class="text-danger">Out of Stock</span>
+            {% endif %}
+        </p>
+    </div>
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Product Information</h5>
+                <a href="{% url 'product_list' %}" class="btn btn-secondary">Back to Products</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
